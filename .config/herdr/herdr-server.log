@@ -1,0 +1,22 @@
+2026-07-23T20:05:51.581177Z  INFO herdr::api::server: api server listening path=/home/somya/.config/herdr/herdr.sock
+2026-07-23T20:05:51.585639Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-07-23T20:05:52.151142Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-23T20:05:52.158975Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-07-23T20:05:52.168417Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=9704
+2026-07-23T20:05:52.169218Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-07-23T20:05:52.169225Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-23T20:05:52.169230Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-23T20:05:52.169232Z  INFO herdr::server::headless: created startup workspace cwd=/home/somya
+2026-07-23T20:05:52.169965Z  INFO herdr::server::headless: client protocol socket listening path=/home/somya/.config/herdr/herdr-client.sock
+2026-07-23T20:05:52.169997Z  INFO herdr::server::headless: herdr server started api_socket=/home/somya/.config/herdr/herdr.sock client_socket=/home/somya/.config/herdr/herdr-client.sock
+2026-07-23T20:05:52.170922Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=9680
+2026-07-23T20:05:52.190078Z  INFO herdr::server::headless: client connected client_id=2 cols=160 rows=48 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-23T20:05:57.174138Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/somya/.config/herdr/session.json workspaces=1
+2026-07-23T20:06:08.208837Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=47 cols=134 scrollback_limit_bytes=10000000
+2026-07-23T20:06:08.210199Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=9768
+2026-07-23T20:06:08.210538Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-23T20:06:10.052018Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-23T20:06:13.215251Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/somya/.config/herdr/session.json workspaces=1
+2026-07-23T20:06:13.522791Z  INFO herdr::server::headless: client detach requested via keybind client_id=2
+2026-07-23T20:06:13.524575Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-07-23T20:35:52.151910Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"

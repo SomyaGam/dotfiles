@@ -1,0 +1,18 @@
+add_newline = false
+format = "$custom$directory$git_branch$cmd_duration$line_break$character"
+
+[git_status]
+disabled = true
+
+[character]
+success_symbol = "[❯](purple)"
+error_symbol = "[❯](red)"
+
+[cmd_duration]
+format = "[$duration]($style) "
+
+[custom.symbol]
+symbol = "WSl"
+format = "[$symbol]($style) "
+style = "Blue"
+when = true
