@@ -4,3 +4,21 @@
 2026-07-23T20:06:10.051796Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
 2026-07-23T20:06:10.051872Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
 2026-07-23T20:06:13.523378Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=9679
+2026-07-25T18:53:38.468347Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19839
+2026-07-25T18:53:38.468840Z  INFO herdr::client: connecting to server path=/home/somya/.config/herdr/herdr-client.sock
+2026-07-25T18:53:38.497918Z  INFO herdr::client: handshake succeeded version=17 encoding=SemanticFrame
+2026-07-25T18:54:45.197094Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-25T18:54:45.198206Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-25T18:54:48.563115Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=19839
+2026-07-25T18:54:50.090234Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19926
+2026-07-25T18:54:50.090258Z  INFO herdr::client: connecting to server path=/home/somya/.config/herdr/herdr-client.sock
+2026-07-25T18:54:50.337618Z  INFO herdr::client: handshake succeeded version=17 encoding=SemanticFrame
+2026-07-25T18:54:52.668703Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=19926
+2026-07-27T18:51:17.563533Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=28081
+2026-07-27T18:51:17.563627Z  INFO herdr::client: connecting to server path=/home/somya/.config/herdr/herdr-client.sock
+2026-07-27T18:51:17.722690Z  INFO herdr::client: handshake succeeded version=17 encoding=SemanticFrame
+2026-07-27T18:51:50.621583Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=28081
+2026-07-27T18:51:53.656079Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=28352
+2026-07-27T18:51:53.656099Z  INFO herdr::client: connecting to server path=/home/somya/.config/herdr/herdr-client.sock
+2026-07-27T18:51:53.904005Z  INFO herdr::client: handshake succeeded version=17 encoding=SemanticFrame
+2026-07-27T18:52:45.251698Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]

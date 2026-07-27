@@ -7,9 +7,9 @@
       "identity_cwd": "/home/somya",
       "public_pane_numbers": {
         "1": 1,
-        "2": 2
+        "3": 3
       },
-      "next_public_pane_number": 3,
+      "next_public_pane_number": 4,
       "public_tab_numbers": [
         1
       ],
@@ -25,12 +25,12 @@
                 "Pane": 1
               },
               "second": {
-                "Pane": 2
+                "Pane": 3
               }
             }
           },
           "panes": {
-            "2": {
+            "3": {
               "cwd": "/home/somya"
             },
             "1": {
@@ -38,7 +38,7 @@
             }
           },
           "zoomed": false,
-          "focused": 2,
+          "focused": 3,
           "root_pane": 1
         }
       ],
