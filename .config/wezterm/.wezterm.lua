@@ -14,12 +14,14 @@ config.default_prog = { "wsl.exe", "--cd", "~", "--", "bash", "-l" }
 config.use_fancy_tab_bar = false
 config.color_scheme = "rose-pine-moon"
 config.font_size = 10.0
+config.font = wezterm.font("JetBrainsMono Nerd Font Mono")
 config.window_background_opacity = 0.50
 config.window_decorations = "RESIZE|INTEGRATED_BUTTONS"
 config.win32_system_backdrop = "Acrylic"
 config.win32_acrylic_accent_color = "#0d0f14"
 config.tab_max_width = 26
 config.audible_bell = "Disabled"
+config.enable_kitty_graphics = true
 
 config.window_padding = {
   left = 3,
