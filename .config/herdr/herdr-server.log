@@ -312,3 +312,5 @@
 2026-07-29T18:48:03.491765Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
 2026-07-29T19:18:03.493566Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
 2026-07-29T19:48:03.495853Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-29T20:18:03.495779Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-29T20:48:03.497029Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
