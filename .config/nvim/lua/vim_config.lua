@@ -11,3 +11,11 @@ o.scrolloff = 16               -- keep cursor away from the screen edge
 o.undofile = true              -- persistent undo across sessions
 o.mouse = ''                   -- no mouse in nvim; also lets Herdr keep host mouse capture off so Escape isn't swallowed
 
+-- Folds start open (LazyVim default). Without this, treesitter/LSP foldmethod=expr
+-- collapses everything into "+------" markers.
+o.foldlevel = 99
+o.foldlevelstart = 99
+o.foldenable = true
+o.foldtext = ''
+o.fillchars = { foldopen = '', foldclose = '', fold = ' ', foldsep = ' ', eob = ' ' }
+
