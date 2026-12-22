@@ -12,6 +12,7 @@ return {
         'c',
         'css',
         'diff',
+        'hcl',
         'html',
         'javascript',
         'jsdoc',
@@ -24,6 +25,7 @@ return {
         'query',
         'regex',
         'rust',
+        'terraform',
         'toml',
         'tsx',
         'typescript',
@@ -46,6 +48,16 @@ return {
       if #to_install > 0 then
         TS.install(to_install)
       end
+
+      -- Neovim's default ft for *.tfvars is terraform-vars; the terraform
+      -- parser highlights it once registered. *.tfvars.example would otherwise
+      -- be ft=conf (last suffix .example).
+      vim.treesitter.language.register('terraform', 'terraform-vars')
+      vim.filetype.add({
+        pattern = {
+          ['.*%.tfvars%.example'] = 'terraform-vars',
+        },
+      })
 
       vim.api.nvim_create_autocmd('FileType', {
         group = vim.api.nvim_create_augroup('nvim-treesitter-features', { clear = true }),
